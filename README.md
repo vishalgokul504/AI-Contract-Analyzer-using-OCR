@@ -267,9 +267,9 @@ Automate large-scale document intelligence pipelines.
 
 ## 👨‍💻 Author
 
-**Arjun R K GitHub: https://github.com/AxArjun**
+**K Vishal Gokul Bhora: https://github.com/vishalgokul504**
 
-**K Vishal Gokul Bhora**
+**Arjun R K GitHub: https://github.com/AxArjun**
 
 **Kavin S GitHub: https://github.com/kavinn-s**
 
